@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this skill or CLI toolkit in your research workflow, please cite it as below."
+type: software
+title: "Journal Figure Craft: Open-License Replication Visual Grammar Mining and Human-Selected Multi-Variant Scientific Plotting Workflow"
+version: "1.0.0"
+date-released: "2026-12-10"
+license: MIT
+repository-code: "https://github.com/chengqing198-lang/journal-figure-craft"
+url: "https://github.com/chengqing198-lang/journal-figure-craft"
+abstract: "Eliminates AI-generated infographic cliches in scientific figures by mining open-license plotting scripts from GitHub and Zenodo replication packages and generating 3 publication-native 159.20 mm vector variants for human selection."
+authors:
+  - family-names: "Wang"
+    given-names: "Chenchen"
+    orcid: "https://orcid.org/0009-0005-4884-3861"
+    affiliation: "Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences; University of Chinese Academy of Sciences"
+keywords:
+  - scientific-figures
+  - replication-packages
+  - matplotlib
+  - ggplot2
+  - econometrics
+  - human-in-the-loop
+  - agent-skill
